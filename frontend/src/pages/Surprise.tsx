@@ -88,7 +88,8 @@ const Surprise: React.FC = () => {
       >
         <source src="/src/assets/song.mp3" type="audio/mpeg" />
         Your browser does not support the audio element.
-      </audio> */}
+   </audio>
+
     <audio
   ref={audioRef}
   loop
